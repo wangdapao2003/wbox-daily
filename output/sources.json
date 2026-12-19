@@ -1,0 +1,16 @@
+{
+  "urls": [
+    {
+      "name": "王二小",
+      "url": "https://raw.githubusercontent.com/wangdapao2003/wbox-daily/main/output/wangerxiao.json"
+    },
+    {
+      "name": "小盒子4K",
+      "url": "https://raw.githubusercontent.com/wangdapao2003/wbox-daily/main/output/4k.json"
+    },
+    {
+      "name": "老刘备",
+      "url": "https://raw.githubusercontent.com/wangdapao2003/wbox-daily/main/output/laoliubei.json"
+    }
+  ]
+}
